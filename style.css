@@ -1,0 +1,40 @@
+#home {
+  background-image: url(images/Museum_art.jpg);
+  background-size: cover;
+  background-repeat: no-repeat;
+  background-position: center;
+}
+
+.heading_gallery,
+.heading_more {
+  text-align: center;
+  margin: 35px;
+  font-style: italic;
+}
+
+img {
+  max-width: 100%;
+}
+
+.gallery {
+  background-color: #dbddf1;
+  padding: 80px 0;
+}
+
+.gallery > img {
+  padding: 15px;
+  width: 100%;
+}
+
+#more, #contact{
+    margin-top: 2rem;
+    padding: 10px;
+}
+
+#contact{
+  margin-top: 10px;
+}
+
+#contact>h4,h2{
+  text-align: center;
+}
